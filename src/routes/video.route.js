@@ -15,16 +15,16 @@ console.log("✅ video routes loaded");
 
 const router = Router();
 
-router.use(verifyJWT); // Apply verifyJWT middleware to all routes in this file
+//router.use(verifyJWT); // Apply verifyJWT middleware to all routes in this file
 
 router
-    .route("/")
+    .route("/videos")
     .get(getAllVideos)
     .post(
         verifyJWT,
         upload.fields([
             {
-                name: "videofile",
+                name: "videoFile",
                 maxCount: 1
             },
             {

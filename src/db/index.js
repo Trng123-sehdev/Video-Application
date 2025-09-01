@@ -10,5 +10,6 @@ const connectDB = async () => {
         process.exit(1)
     }
 }
+console.log("Connecting to:", `${process.env.MONGODB_URI}/${DB_NAME}`);
 
 export default connectDB
